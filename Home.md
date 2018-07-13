@@ -9,3 +9,5 @@ Welcome to the risyu wiki!
 `$ sudo apt-get install python3-dev`
 
 `$ sudo pip install mojimoji`
+
+`$ python3 manage.py runserver 0.0.0.0:8000`
