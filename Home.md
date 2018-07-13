@@ -6,5 +6,6 @@ sudo pip install django-toolbelt
 
 sudo pip install bs4
 
-sudo apt-get -y install python-dev
+sudo apt-get -y install python3-dev
 
+pip install mojimoji
